@@ -1,0 +1,2 @@
+# Predicting-Today-s-Temperature-based-on-yesterday-s-Temperature
+This project predicts today's temperature using yesterday's temperature with a Deep Learning LSTM model. Historical temperature data is used to train the model. The predicted temperature is compared with the actual temperature to evaluate the model's performance. This project demonstrates time-series forecasting using Python and Google Colab.
